@@ -1,0 +1,4 @@
+interface:
+  display_name: "简历优化"
+  short_description: "按JD核验证据，生成定制、ATS与BOSS简历及HR追问"
+  default_prompt: "Use $resume-builder to map my evidence to this JD and create a truthful tailored resume, ATS text version, and likely HR questions."
